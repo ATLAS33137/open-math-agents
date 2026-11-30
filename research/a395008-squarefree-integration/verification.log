@@ -1,0 +1,68 @@
+invoking ['lean', '-j1', '-M3520', '-DElab.async=false', '--root=/private/tmp/atlas-sq3/parts', '-o', '/private/tmp/atlas-sq3/parts/PublishedArithmetic.olean', '/private/tmp/atlas-sq3/parts/PublishedArithmetic.lean']
+/private/tmp/atlas-sq3/parts/PublishedArithmetic.lean:234:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/private/tmp/atlas-sq3/parts/PublishedArithmetic.lean:248:21: warning: `Prime.not_unit` has been deprecated: Use `Prime.not_isUnit` instead
+/private/tmp/atlas-sq3/parts/PublishedArithmetic.lean:359:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/private/tmp/atlas-sq3/parts/PublishedArithmetic.lean:360:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/private/tmp/atlas-sq3/parts/PublishedArithmetic.lean:574:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/private/tmp/atlas-sq3/parts/PublishedArithmetic.lean:630:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+exit 0 peak 3503898624
+invoking ['lean', '-j1', '-M3520', '-DElab.async=false', '--root=/private/tmp/atlas-sq3/parts', '-o', '/private/tmp/atlas-sq3/parts/PublishedThreeSquares.olean', '/private/tmp/atlas-sq3/parts/PublishedThreeSquares.lean']
+/private/tmp/atlas-sq3/parts/PublishedThreeSquares.lean:121:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+/private/tmp/atlas-sq3/parts/PublishedThreeSquares.lean:144:49: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+/private/tmp/atlas-sq3/parts/PublishedThreeSquares.lean:180:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/private/tmp/atlas-sq3/parts/PublishedThreeSquares.lean:205:54: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+exit 0 peak 3434397696
+invoking ['lean', '-j1', '-M3520', '-DElab.async=false', '--root=/private/tmp/atlas-sq3/parts', '-o', '/private/tmp/atlas-sq3/parts/Squarefree3.olean', '/private/tmp/atlas-sq3/parts/Squarefree3.lean']
+'A395008Squarefree.squarefree_two_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 peak 1669709824
+invoking ['lean', '-j1', '-M3520', '-DElab.async=false', '--root=/private/tmp/atlas-sq3/parts', '-o', '/private/tmp/atlas-sq3/parts/IntegratedSquarefree.olean', '/private/tmp/atlas-sq3/parts/IntegratedSquarefree.lean']
+exit 0 peak 3367403520
+invoking ['lean', '-j1', '-M3520', '-DElab.async=false', '--root=/private/tmp/atlas-sq3/parts', '/private/tmp/atlas-sq3/parts/IndependentAudit.lean']
+'threeSquaresNat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A395008Squarefree.exact_two_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0 peak 3314302976
+invoking ['leanchecker', '-v', 'IntegratedSquarefree']
+replaying IntegratedSquarefree
+exit 0 peak 2836004864
