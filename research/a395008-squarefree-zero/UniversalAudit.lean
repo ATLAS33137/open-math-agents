@@ -1,0 +1,6 @@
+import UniversalBounds
+#print axioms A395008SquarefreeZero.venue_of_diagonal_cap
+#print axioms A395008SquarefreeZero.norm_iff_cubic
+#print axioms A395008SquarefreeZero.window_of_diagonal_cap
+#print axioms A395008SquarefreeZero.arithmetic_progression_trap
+#print axioms A395008SquarefreeZero.trap_is_eligible
